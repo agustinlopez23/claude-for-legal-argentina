@@ -6,3 +6,4 @@
 __pycache__/
 *.pyc
 instaladores/_update.log
+.atl/
