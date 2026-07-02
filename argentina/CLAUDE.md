@@ -2,7 +2,7 @@ Perfil de práctica · Derecho argentino
 
 Archivo de configuración para el sistema claude-for-legal · Adaptación argentina.
 Reemplaza el CLAUDE.md original orientado a derecho norteamericano.
-Repo: https://github.com/cristianaboitiz-eng/claude-for-legal-argentina
+Repo: https://github.com/Probanza-ar/claude-for-legal-argentina
 
 
 Primera vez que usás este sistema
@@ -394,9 +394,10 @@ Para consultas de una sola área: el sistema indica qué perfil cargar y puede c
 Para consultas multidisciplinarias (ejemplo: M&A con impacto laboral e impositivo): el sistema identifica todas las áreas involucradas, indica qué perfiles cargar, y opera con el conocimiento base del CLAUDE.md general hasta que se carguen los perfiles.
 
 Perfiles disponibles y cuándo activarlos:
-PerfilActivar cuando la consulta involucra...laboral-CLAUDE.mdcontrato de trabajo, despido, liquidación, accidente laboral, sindicato, CCTlaboral-CLAUDE.md + laboral/telegrama/telegramas-SKILL.mdtelegramas laborales, cartas documento, intimaciones, notificaciones fehacientes laboralescivil-CLAUDE.md + ejemplos-civil.mddaños y perjuicios, responsabilidad civil, contratos civiles, prescripción civilcontratos/CLAUDE.md + contratos/red-flags.mdrevisión o redacción de contratos (NDA, servicios, compraventa, locación, SaaS, mutuo, agencia)societario-CLAUDE.md + ejemplos-societario.mdconstitución de sociedades, M&A, due diligence, pactos de accionistasadministrativo-CLAUDE.mdrecurso administrativo, responsabilidad del Estado, contratación pública, empleo públicotributario-CLAUDE.mdARCA, TFN, IVA, Ganancias, ingresos brutos, régimen penal tributariopenal-CLAUDE.mdimputado, procesado, defensa penal, querella, medidas cautelares penalesespecialidades/medicina-legal-CLAUDE.mdinforme médico-legal pericial, lesiones, imputabilidad, incapacidad laboral, invalidez previsional, praxis médica, amparo de salud, pericia en fuero penal / civil / seguridad socialfamilia-CLAUDE.mddivorcio, alimentos, cuidado personal, filiación, adopción, violencia familiarconcursos-CLAUDE.mdconcurso preventivo, quiebra, verificación de créditos, APE, cramdownplazos-SKILL.mdcómputo de plazos procesales o administrativos, prescripción, caducidad, ferias judiciales, SECLOdiagnostico-SKILL.mddiagnóstico previo de cualquier escrito aportado antes de modificarlo
-Para conectores de fuentes primarias (InfoLEG, BORA, SAIJ, SCBA, CSJN, etc.):
-ver argentina/fuentes.md.
+PerfilActivar cuando la consulta involucra...laboral-CLAUDE.mdcontrato de trabajo, despido, liquidación, accidente laboral, sindicato, CCTlaboral-CLAUDE.md + laboral/telegrama/telegramas-SKILL.mdtelegramas laborales, cartas documento, intimaciones, notificaciones fehacientes laboralescivil-CLAUDE.md + ejemplos-civil.mddaños y perjuicios, responsabilidad civil, contratos civiles, prescripción civilcontratos/CLAUDE.md + contratos/red-flags.mdrevisión o redacción de contratos (NDA, servicios, compraventa, locación, SaaS, mutuo, agencia)societario-CLAUDE.md + ejemplos-societario.mdconstitución de sociedades, M&A, due diligence, pactos de accionistasadministrativo-CLAUDE.mdrecurso administrativo, responsabilidad del Estado, contratación pública, empleo públicotributario-CLAUDE.mdARCA, TFN, IVA, Ganancias, ingresos brutos, régimen penal tributariopenal-CLAUDE.mdimputado, procesado, defensa penal, querella, medidas cautelares penalesespecialidades/medicina-legal-CLAUDE.mdinforme médico-legal pericial, lesiones, imputabilidad, incapacidad laboral, invalidez previsional, praxis médica, amparo de salud, pericia en fuero penal / civil / seguridad socialfamilia-CLAUDE.mddivorcio, alimentos, cuidado personal, filiación, adopción, violencia familiarconcursos-CLAUDE.mdconcurso preventivo, quiebra, verificación de créditos, APE, cramdownprevisional-CLAUDE.md + ejemplos-previsional.mdreajuste de haberes, movilidad jubilatoria, haber inicial, denegatoria de beneficio de ANSES, jubilación, pensión, retiro por invalidez del SIPA, PUAM, moratoria previsional, Fuero Federal de la Seguridad Socialtransito-CLAUDE.md + transito/descargos/descargos-SKILL.mdmulta o infracción de tránsito, acta, fotomulta, descargo o apelación ante controlador o juez de faltas, denuncia de venta frente a infracciónplazos-SKILL.mdcómputo de plazos procesales o administrativos, prescripción, caducidad, ferias judiciales, SECLOdiagnostico-SKILL.mddiagnóstico previo de cualquier escrito aportado antes de modificarlobucles-SKILL.mdarmar o fundamentar desde cero un escrito de fondo (demanda, contestación, recurso, alegato): bucle con criterio de salida verificable y nodo bloqueante de plazo / competencia / agotamiento antes del fondoinmobiliario-CLAUDE.md + inmobiliario/inmobiliario-CORDOBA-CLAUDE.mdconsulta involucra contrato de locación urbana (análisis, revisión, redacción), desalojo, ejecución de alquileres o expensas, compraventa de inmuebles, propiedad horizontal, corretaje inmobiliario, boleto de compraventainmobiliario-CLAUDE.md + inmobiliario/inmobiliario-CORDOBA-CLAUDE.md + inmobiliario/intimaciones/intimaciones-inmobiliario-SKILL.mdcarta documento en materia inmobiliaria, intimación de pago de alquiler, intimación de desalojo extrajudicial, intimación de expensas, notificación de rescisión anticipada por el locatario, carta documento por vicios del inmueble
+Para conectores de fuentes primarias (hub mcp-legal-ar) y para rutear cada pieza
+del escrito a su fuente - incluida la verificación de vigencia de la norma y del
+precedente - ver argentina/fuentes.md.
 
 Instrucciones operativas generales
 
@@ -428,6 +429,7 @@ argentina/
   diagnostico-SKILL.md              # Skill de diagnóstico previo (transversal)
   diagnostico-casos-prueba.md       # Casos de prueba para verificar el skill de diagnóstico
   plazos-SKILL.md                   # Skill de cómputo de plazos procesales y administrativos
+  bucles-SKILL.md                   # Skill de bucle de fundamentación (armado de escritos de fondo desde cero)
   contratos/                         # Perfil unificado para revisión y redacción de contratos
     CLAUDE.md                          # Perfil de práctica - contratos bajo derecho argentino
     red-flags.md                       # Lista de alertas para revisión de contratos (activ. automática)
@@ -455,12 +457,40 @@ argentina/
         bloque-07-salud-hostigamiento.md
         bloque-08-construccion.md
   penal-CLAUDE.md                   # Perfil derecho penal
+  previsional-CLAUDE.md             # Perfil derecho previsional (SIPA - Fuero Federal de la Seguridad Social)
   societario-CLAUDE.md              # Perfil derecho societario (LGS)
+  transito-CLAUDE.md                # Perfil infracciones y multas de tránsito
+  transito/
+    descargos/
+      descargos-SKILL.md            # Instrucciones operativas del skill de descargos
+      modelos/                       # Modelos de descargo y recurso por causal
+        modelo-01-nulidad-formal.md
+        modelo-02-urgencia-fuerza-mayor.md
+        modelo-03-denuncia-de-venta.md
+        modelo-04-falta-notificacion-prescripcion.md
+        modelo-05-error-identificacion.md
+        modelo-06-recurso-apelacion.md
+        modelo-07-defensa-a-distancia-art71.md
+  inmobiliario-CLAUDE.md            # Perfil derecho inmobiliario (locación, compraventa, PH, corretaje - federal)
+  inmobiliario/
+    inmobiliario-CORDOBA-CLAUDE.md  # Capa jurisdiccional Córdoba: CPCC Ley 8465, Ley 9445 corretaje, sellos, Registro General
+    intimaciones/
+      intimaciones-inmobiliario-SKILL.md  # Skill de comunicaciones fehacientes extrajudiciales inmobiliarias
+      modelos/
+        modelo-01-intimacion-pago-alquiler.md
+        modelo-02-intimacion-desalojo-vencimiento.md
+        modelo-03-intimacion-expensas.md
+        modelo-04-rescision-anticipada-locatario.md
+        modelo-05-carta-documento-vicios-inmueble.md
   tributario-CLAUDE.md              # Perfil derecho tributario
   ejemplos-civil.md                 # Casos de daños y responsabilidad civil
+  ejemplos-discapacidad.md          # Amparo de salud, AT y reintegros - casos modelo
+  ejemplos-familia.md               # Casos modelo de familia
+  ejemplos-laboral.md               # Liquidaciones laborales - casos modelo y checklist
+  ejemplos-penal.md                 # Casos modelo penales
+  ejemplos-previsional.md           # Reajuste de haberes: haber inicial, movilidad, retroactivo e intereses
   ejemplos-societario.md            # Due diligence y pactos de accionistas
   fuentes.md                        # Conectores MCP y fuentes primarias
-  macos-automation.md               # Módulo opcional - automatización de escritorio macOS (Claude Code)
   legal.local.md.template           # Template de configuración local del estudio (por rama del derecho)
   evals/                            # Casos de control para verificar perfiles de área
     README.md                       # Formato estándar y áreas prioritarias
