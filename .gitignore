@@ -12,3 +12,9 @@ instaladores/_update.log
 # El template *.template se versiona; el archivo real llenado NUNCA se sube.
 legal.local.md
 *.local.md
+
+# Documentos semilla reales del estudio (contratos, demandas, intimaciones con
+# datos de clientes: nombre, DNI/CUIT, domicilio). NUNCA se suben: este repo es
+# un fork publico. Cualquier carpeta *.local/ queda fuera de git. Entre las PCs
+# del propio usuario se sincroniza sola porque el repo vive dentro de OneDrive.
+*.local/

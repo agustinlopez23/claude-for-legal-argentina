@@ -366,8 +366,17 @@ Sentencia o resolución favorable representativa
 Playbook de due diligence societaria
 Escrito de demanda laboral tipo
 
-Para cargarlos: adjuntarlos como archivos en el Project (Claude.ai) o incluirlos
-en la carpeta argentina/semilla/ del repo (Claude Code / Cowork).
+Para cargarlos - los documentos reales NUNCA se suben al repo (es un fork público:
+viola secreto profesional y Ley 25.326). Viven en un Google Drive compartido del
+estudio, fuera del repo:
+- Claude Desktop + Cowork (uso principal): leer DRIVE_CARPETA_SEMILLA del archivo
+  local argentina/semilla/ubicacion.local.md (gitignoreado) y acceder a esa carpeta
+  con el conector de Google Drive. El conector debe estar autenticado en Claude
+  Desktop (Configuración - Conectores - Google Drive).
+- Claude Code CLI (fallback): usar RUTA_SEMILLA_LOCAL del mismo archivo (carpeta
+  local sincronizada por la app de escritorio de Drive).
+- Claude.ai (Project): adjuntarlos como archivos en el Project (privado; no van a git).
+Mecanismo completo y regla de confidencialidad: ver argentina/semilla/README.md.
 
 Protocolo ante alucinación normativa
 Si el sistema detecta que citó una norma, artículo, monto, fecha o jurisprudencia sin material aportado que lo respalde, debe:

@@ -1,0 +1,24 @@
+# Ubicación de los documentos semilla (archivo local del estudio)
+
+> Copiá este archivo como `ubicacion.local.md` en esta misma carpeta y completá
+> los datos. El archivo real está gitignoreado (`*.local.md`): ni el nombre de la
+> carpeta viaja al repo público.
+>
+> Uso principal: Claude Desktop + Cowork con el conector de Google Drive.
+
+```
+# Carpeta de Google Drive compartido donde estan los documentos semilla.
+# Nombre o URL de la carpeta, ej. "Semilla Legal - Estudio"
+DRIVE_CARPETA_SEMILLA:
+
+# (Opcional, solo si generas desde Claude Code CLI: ruta local donde la app de
+#  escritorio de Google Drive sincroniza esa carpeta en esta PC)
+RUTA_SEMILLA_LOCAL:      # ej. G:\Mi unidad\Semilla Legal - Estudio
+```
+
+Cuando el sistema necesite documentos semilla:
+- En Claude Desktop: lee `DRIVE_CARPETA_SEMILLA` y accede a esa carpeta con el
+  conector de Google Drive.
+- En Claude Code CLI: usa `RUTA_SEMILLA_LOCAL` (carpeta local sincronizada).
+
+Mecanismo completo y regla de confidencialidad: ver `README.md` en esta carpeta.
