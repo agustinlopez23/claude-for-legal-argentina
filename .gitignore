@@ -7,3 +7,8 @@ __pycache__/
 *.pyc
 instaladores/_update.log
 .atl/
+
+# Configuracion local del estudio con datos sensibles (matricula, CUIT, clientes).
+# El template *.template se versiona; el archivo real llenado NUNCA se sube.
+legal.local.md
+*.local.md
