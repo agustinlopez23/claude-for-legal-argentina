@@ -70,7 +70,7 @@ Si elige la Opcion A, necesito ademas:
 Antes de incluir cualquier cita legal:
 
 1. Identificar el regimen de locacion por fecha del contrato (A/B/C segun `inmobiliario-CLAUDE.md`).
-2. Verificar el plazo minimo de intimacion previa: para desalojo por falta de pago en Cordoba, la intimacion debe otorgar 10 dias corridos con indicacion del lugar de pago (CPCC Cordoba Ley 8465 [VERIFICAR VIGENCIA]). En otras jurisdicciones verificar el codigo procesal local.
+2. Verificar el plazo minimo de intimacion previa: para desalojo por falta de pago en Cordoba, la intimacion debe otorgar 10 dias corridos con indicacion del lugar de pago y exigir una deuda de dos meses completos (art. 750 CPCC Cordoba Ley 8465 [VERIFICAR VIGENCIA]). En otras jurisdicciones verificar el codigo procesal local.
 3. Para rescision anticipada: verificar que el contrato sea del Regimen C (DNU 70/2023). Si es Regimen B, aplican reglas distintas de preaviso y compensacion; no usar el modelo de 10%.
 4. Para expensas: verificar que el certificado cumpla los requisitos formales antes de usar el apercibimiento de ejecucion.
 
@@ -194,4 +194,4 @@ Ver carpeta `modelos/` en este mismo directorio:
 ---
 
 *Ultima actualizacion: julio 2026*
-*Normativa base: CCCN arts. 1201-1204, 1218, 1221 (texto DNU 70/2023), 2048, 2056. CPCC Cordoba Ley 8465 arts. 751 y ss. (desalojo), 414 y ss. (ejecutivo). DNU 70/2023 [VERIFICAR VIGENCIA: bloque civil]. Ley 27.551 DEROGADA por DNU 70/2023 desde 30/12/2023 (aplica a contratos Regimen B).*
+*Normativa base: CCCN arts. 1201-1204, 1218, 1221 (texto DNU 70/2023), 2048, 2056. CPCC Cordoba Ley 8465 arts. 750 (intimacion previa), 751 y ss. (desalojo), 765 (separacion cobro/desalojo), 414 y ss. (ejecutivo). DNU 70/2023 [VERIFICAR VIGENCIA: bloque civil]. Ley 27.551 DEROGADA por DNU 70/2023 desde 30/12/2023 (aplica a contratos Regimen B).*

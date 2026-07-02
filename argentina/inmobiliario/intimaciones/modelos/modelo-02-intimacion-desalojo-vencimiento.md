@@ -44,7 +44,7 @@ NORMAS APLICABLES:
 |---|---|---|---|
 | CCCN | 1218 | Restitucion del inmueble al vencimiento - obligacion del locatario | [VERIFICAR VIGENCIA] |
 | CCCN | 1209 | Conservacion del inmueble y restitucion en las condiciones recibidas | [VERIFICAR VIGENCIA] |
-| Ley 8465 CPCC Cordoba | 751 y ss. | Proceso de desalojo por vencimiento de contrato | [VERIFICAR VIGENCIA: post-Ley 10906/2023] |
+| Ley 8465 CPCC Cordoba | 751 y ss. | Proceso de desalojo por vencimiento de contrato (juicio abreviado) | [VERIFICAR VIGENCIA] |
 
 ________________________________________
 
@@ -72,7 +72,7 @@ Marcadores pendientes:
 
 Normas con [VERIFICAR VIGENCIA]:
 - CCCN arts. 1209, 1218
-- Ley 8465 CPCC Cordoba arts. 751 y ss. (post-Ley 10906/2023)
+- Ley 8465 CPCC Cordoba arts. 751 y ss. (desalojo, juicio abreviado)
 
 Decisiones estructurales por defecto:
 - El modelo no incluye el apercibimiento de ejecucion de alquileres porque esta intimacion es por vencimiento de contrato. Si ademas hay alquileres impagos, usar tambien el Modelo 01 o combinar a criterio del abogado en una sola carta.

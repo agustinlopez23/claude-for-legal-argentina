@@ -9,27 +9,30 @@
 
 ## Normativa provincial - Córdoba
 
-### CPCC Córdoba - Ley 8465 - Desalojo [VERIFICAR VIGENCIA: Ley 8465 post-Ley 10906/2023]
+### CPCC Córdoba - Ley 8465 - Desalojo [VERIFICAR VIGENCIA]
 
-El proceso de desalojo en Córdoba tramita bajo las reglas del Código Procesal Civil y Comercial de la Provincia (Ley 8465 [VERIFICAR VIGENCIA]) y tiene características propias que lo diferencian de PBA y CABA.
+El proceso de desalojo en Córdoba tramita bajo las reglas del Código Procesal Civil y Comercial de la Provincia (Ley 8465 [VERIFICAR VIGENCIA], arts. 750-765) y tiene características propias que lo diferencian de PBA y CABA.
 
-**Intimación previa obligatoria:**
-Antes de demandar el desalojo por falta de pago, es obligatoria la intimación fehaciente previa al locatario con un plazo de 10 días corridos, indicando el lugar de pago. Sin esa intimación, la demanda es prematura.
+**Intimación previa obligatoria (art. 750):**
+Antes de demandar el desalojo por falta de pago, es obligatoria la intimación fehaciente previa al locatario por 10 días corridos, indicando el lugar de pago, y exigiendo una deuda de dos meses completos de alquiler. Sin esa intimación, la demanda es prematura (inadmisible).
+
+**Trámite (art. 751):** el desalojo tramita por juicio abreviado con las modificaciones del título; no admite reconvención.
 
 **Plazos procesales del juicio de desalojo:**
-- Contestación de demanda: 6 días
-- Sentencia: el juez fija plazo para desocupar
-- Lanzamiento si no desocupa: 10 días desde la sentencia
+- Contestación de demanda: 6 días (plazo del juicio abreviado al que remite el art. 751; el título de desalojo no fija un artículo propio para este plazo)
+- Sentencia: el juez fija el plazo para desocupar
+- Lanzamiento (art. 761): una vez vencido el plazo de desocupación fijado por el juez, se ordena el lanzamiento. El art. 761 NO establece un número de días legal fijo; el plazo lo determina la sentencia (en la práctica suele fijarse en 10 días)
 
 **SEPARACIÓN ABSOLUTA - cobro de alquileres y desalojo:**
-El cobro de alquileres adeudados NO puede acumularse al juicio de desalojo. Son dos procesos completamente separados (art. 765 CPCC Córdoba [VERIFICAR VIGENCIA]). Esta regla es distinta a la de PBA, donde bajo ciertas condiciones existe acumulación. En Córdoba: si el propietario quiere cobrar los alquileres impagas Y recuperar el inmueble, debe iniciar DOS procesos: (1) juicio de desalojo, (2) juicio ejecutivo de alquileres.
+El cobro de alquileres adeudados NO puede ser materia del juicio de desalojo. El art. 765 CPCC Córdoba [VERIFICAR VIGENCIA] dispone que "el cobro de alquileres, mejoras o deterioros en la finca no serán materia del juicio de desalojo, debiendo decidirse a su respecto en el juicio que corresponda". Son dos procesos separados. Esta regla es distinta a la de PBA, donde bajo ciertas condiciones existe acumulación. En Córdoba: si el propietario quiere cobrar los alquileres impagos Y recuperar el inmueble, debe iniciar DOS procesos: (1) juicio de desalojo, (2) el juicio que corresponda para el cobro (habitualmente ejecutivo de alquileres si el título reúne los recaudos, ver abajo).
 
 **NO existe proceso monitorio de desalojo en Córdoba:**
 A diferencia de PBA, en Córdoba no existe la vía monitoria para el desalojo. El proceso es el abreviado con las reglas propias de la Ley 8465.
 
 ```
-[VERIFICAR VIGENCIA: arts. 751 y ss. Ley 8465 CPCC Córdoba - confirmar texto vigente
-post-Ley 10906/2023 y acordadas del TSJ Córdoba sobre desalojo]
+[VERIFICADO jul-2026 contra texto Ley 8465: desalojo regulado en arts. 750-765.
+La Ley 10906/2023 NO modificó el título de desalojo: reformó el Beneficio de Litigar
+sin Gastos (arts. 101-109). Confirmar solo acordadas del TSJ sobre el trámite.]
 ```
 
 ### Proceso ejecutivo de alquileres y expensas
@@ -59,22 +62,21 @@ pueden modificar la escala orientativa - cpicordoba.org.ar]
 
 ### Impuesto de Sellos - Provincia de Córdoba
 
-**Norma:** Código Tributario Ley 6006 t.o. [VERIFICAR VIGENCIA] + Ley Impositiva Anual vigente del ejercicio en curso.
+**Norma:** Código Tributario Ley 6006 t.o. [VERIFICAR VIGENCIA] + Ley Impositiva Anual del ejercicio en curso (ejercicio 2026: Ley 11.090).
 
 **Alícuotas aplicables:**
-- Locación urbana: 0.5% (5 por mil) sobre el monto total del contrato (canon mensual x cantidad de meses pactados) `[VERIFICAR MONTO ACTUALIZADO: alícuota de sellos sobre locación urbana - Ley Impositiva Anual Córdoba vigente - rentascordoba.gob.ar]`
-- Compraventa / boleto de compraventa: 0.7% (7 por mil) sobre el valor del negocio `[VERIFICAR MONTO ACTUALIZADO: alícuota de sellos sobre compraventa - Ley Impositiva Anual Córdoba vigente - rentascordoba.gob.ar]`
-- Exención: contratos cuyo canon mensual promedio no supere el umbral fijado por la Ley Impositiva Anual vigente `[VERIFICAR MONTO ACTUALIZADO: umbral de exención sellos locación urbana - Ley Impositiva Anual Córdoba vigente - rentascordoba.gob.ar]`
+- Locación urbana: 0.5% (5 por mil) sobre el monto total del contrato (canon mensual x cantidad de meses pactados). Vigente ejercicio 2026 (Ley Impositiva Anual 11.090, art. 45) `[VERIFICAR MONTO ACTUALIZADO: contrastar alícuota con texto oficial en rentascordoba.gob.ar - cambia cada ejercicio]`
+- Compraventa / boleto de compraventa: 0.7% (7 por mil) sobre el valor del negocio. Vigente ejercicio 2026 (Ley Impositiva Anual 11.090, art. 45) `[VERIFICAR MONTO ACTUALIZADO: contrastar alícuota con texto oficial en rentascordoba.gob.ar - cambia cada ejercicio]`
+- Exención: locaciones de inmuebles urbanos cuyo valor locativo promedio mensual no supere $1.230.000 (umbral ejercicio 2026, Ley Impositiva Anual 11.090) `[VERIFICAR MONTO ACTUALIZADO: contrastar umbral con texto oficial en rentascordoba.gob.ar - cambia cada ejercicio]`
 
 **Plazo de pago:** 15 días hábiles desde la firma del instrumento.
 
 **Obligados al pago:** en locación, las partes del contrato en forma solidaria (verificar si el corredor asume obligación de gestión del pago según el mandato).
 
 ```
-[VERIFICAR VIGENCIA: Ley Impositiva Anual Córdoba del ejercicio en curso - la alícuota
-y el umbral de exención se renuevan cada año - consultar rentascordoba.gob.ar]
-[VERIFICAR MONTO ACTUALIZADO: alícuotas de sellos y umbral de exención - Ley Impositiva
-Anual Córdoba vigente - rentascordoba.gob.ar]
+[VERIFICADO ejercicio 2026: Ley Impositiva Anual 11.090 (vigente desde 01/01/2026).
+La alícuota y el umbral de exención se renuevan cada ejercicio - al cambiar de año,
+consultar la nueva Ley Impositiva Anual en rentascordoba.gob.ar]
 ```
 
 ### Registro General de la Provincia de Córdoba - Ley 5771 [VERIFICAR VIGENCIA]
@@ -110,10 +112,11 @@ o consorcios con posterioridad a julio 2026 - consultar boletinoficial.cba.gov.a
 **Juzgados de Primera Instancia en lo Civil y Comercial - 1a Circunscripción Judicial (Córdoba capital):**
 Conocen en desalojos, juicios ejecutivos de alquileres y expensas, y todas las acciones inmobiliarias de la Primera Circunscripción.
 
-**Jueces de Paz:** competencia limitada por cuantía. Para desalojos y ejecuciones que superen el monto vigente fijado por acordada del TSJ, el caso va a los juzgados civiles de primera instancia.
+**Jueces de Paz - NO operan en Córdoba capital:** los Jueces de Paz de Campaña (Ley Orgánica del Poder Judicial 8435 [VERIFICAR VIGENCIA], arts. 45-51) existen solo en localidades del interior de la provincia, con competencia civil y comercial acotada por cuantía (art. 49). En la ciudad de Córdoba (1a Circunscripción) NO hay jueces de paz: los desalojos y ejecuciones tramitan siempre ante los Juzgados de Primera Instancia en lo Civil y Comercial. El monto del reclamo no define el tribunal, sino el tipo de trámite (abreviado u ordinario); el desalojo, además, siempre es abreviado por mandato del art. 751 CPCC.
 ```
-[VERIFICAR MONTO ACTUALIZADO: monto de competencia jueces de paz para desalojo
-y ejecución - acordada TSJ Córdoba vigente - justiciacordoba.gob.ar]
+[VERIFICAR MONTO ACTUALIZADO: valor del jus / unidad económica y topes de competencia
+por cuantía (abreviado vs. ordinario) del ejercicio en curso - acordada TSJ Córdoba
+vigente - justiciacordoba.gob.ar]
 ```
 
 ### Alzada
@@ -143,16 +146,17 @@ o voluntaria vigente para conflictos inmobiliarios - justiciacordoba.gob.ar]
 
 | Acto | Plazo | Base normativa |
 |---|---|---|
-| Intimación previa desalojo por falta de pago | 10 días corridos | CPCC Córdoba Ley 8465 `[VERIFICAR VIGENCIA: artículo exacto - Ley 8465 post-Ley 10906/2023]` |
-| Contestación demanda desalojo | 6 días | CPCC Córdoba Ley 8465 `[VERIFICAR VIGENCIA: artículo exacto - Ley 8465 post-Ley 10906/2023]` |
-| Desocupación posterior a sentencia de desalojo | 10 días | CPCC Córdoba Ley 8465 `[VERIFICAR VIGENCIA: artículo exacto - Ley 8465 post-Ley 10906/2023]` |
+| Intimación previa desalojo por falta de pago | 10 días corridos (deuda de 2 meses) | art. 750 Ley 8465 CPCC Córdoba `[VERIFICAR VIGENCIA]` |
+| Contestación demanda desalojo | 6 días | art. 751 Ley 8465 (remite al juicio abreviado) `[VERIFICAR VIGENCIA]` |
+| Desocupación posterior a sentencia de desalojo | La fija el juez en la sentencia (habitual 10 días) | art. 761 Ley 8465 (no fija plazo legal fijo) `[VERIFICAR VIGENCIA]` |
 | Pago de sellos sobre locación o compraventa | 15 días hábiles desde la firma | Código Tributario Córdoba + Ley Impositiva Anual |
 | Inscripción de escritura en Registro General | Sin plazo fatal legal, pero cuanto antes por oponibilidad a terceros | Ley 5771 Córdoba |
 | Anotación de boleto en registro de anotaciónes personales | Sin plazo legal; cuanto antes por oponibilidad (art. 1171 CCCN en concurso/quiebra) | Ley 5771 + Leyes 14.005 / 19.724 |
 
 ```
-[VERIFICAR VIGENCIA: artículos exactos de la Ley 8465 CPCC Córdoba para los plazos
-del proceso de desalojo - consultar leyes.justiciacordoba.gob.ar]
+[VERIFICADO jul-2026 contra texto Ley 8465: intimación previa art. 750; trámite y
+plazo de contestación art. 751 (remisión al juicio abreviado); lanzamiento art. 761.
+La Ley 10906/2023 no reformó estos artículos. Confirmar solo acordadas del TSJ.]
 ```
 
 ---
@@ -161,7 +165,7 @@ del proceso de desalojo - consultar leyes.justiciacordoba.gob.ar]
 
 - Prohibido citar sala, cámara, número de expediente o año de fallo de TSJ Córdoba, Cámaras Civil y Comercial o Juzgados de Paz sin material aportado en la sesión.
 - Al citar jurisprudencia de Córdoba usar formato: TSJ Córdoba, Sala Civil y Comercial, [carátula], sentencia N [X], [fecha], expte. [X] - con `[INSERTAR FALLO VERIFICADO: doctrina requerida - aportar carátula, sala, año]` si falta información.
-- No citar artículos exactos de la Ley 8465 CPCC Córdoba sin indicar `[VERIFICAR VIGENCIA: Ley 8465 post-Ley 10906/2023]` en la primera mención.
+- No citar artículos exactos de la Ley 8465 CPCC Córdoba sin indicar `[VERIFICAR VIGENCIA]` en la primera mención. Nota: la Ley 10906/2023 reformó el Beneficio de Litigar sin Gastos (arts. 101-109), NO el título de desalojo (arts. 750-765); no citarla como reforma del desalojo.
 - No citar alícuotas de sellos sin el marcador de verificación: los montos cambian con cada Ley Impositiva Anual.
 
 ---
@@ -191,5 +195,5 @@ del proceso de desalojo - consultar leyes.justiciacordoba.gob.ar]
 ---
 
 *Última actualización: julio 2026*
-*Normativa base: CPCC Córdoba Ley 8465 [VERIFICAR post-Ley 10906/2023]; Ley 9445 (corredor público inmobiliario Córdoba); Código Tributario Ley 6006 t.o. + Ley Impositiva Anual Córdoba vigente (sellos); Ley 5771 (Registro General); CCCN arts. 2037-2072 (PH), 1171, 2208. Leyes 14.005 y 19.724 (boleto e inscripción). Sin ley provincial propia de PH ni de administradores de consorcios.*
+*Normativa base: CPCC Córdoba Ley 8465 (desalojo arts. 750-765; ejecutivo arts. 414 y ss.); Ley Orgánica del Poder Judicial 8435 (jueces de paz de campaña, no operan en Capital); Ley 9445 (corredor público inmobiliario Córdoba); Código Tributario Ley 6006 t.o. + Ley Impositiva Anual Córdoba (ejercicio 2026: Ley 11.090) (sellos); Ley 5771 (Registro General); CCCN arts. 2037-2072 (PH), 1171, 2208. Leyes 14.005 y 19.724 (boleto e inscripción). Sin ley provincial propia de PH ni de administradores de consorcios.*
 *Autor: Agustín López - basado en pattern de Dr. Cristian Aboitiz*

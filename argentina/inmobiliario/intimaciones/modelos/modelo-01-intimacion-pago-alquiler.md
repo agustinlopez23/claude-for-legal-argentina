@@ -47,9 +47,9 @@ NORMAS APLICABLES:
 |---|---|---|---|
 | CCCN | 1208 | Obligacion del locatario de pagar el canon | [VERIFICAR VIGENCIA] |
 | CCCN | 1219 (texto DNU 70/2023) | Resolucion imputable al locatario - falta de pago | [VERIFICAR VIGENCIA: texto post-DNU 70/2023] |
-| Ley 8465 CPCC Cordoba | 751 y ss. | Proceso de desalojo Cordoba - intimacion previa obligatoria 10 dias corridos | [VERIFICAR VIGENCIA: post-Ley 10906/2023] |
-| Ley 8465 CPCC Cordoba | 765 | Separacion desalojo / cobro de alquileres | [VERIFICAR VIGENCIA: post-Ley 10906/2023] |
-| Ley 8465 CPCC Cordoba | 414 y ss. | Proceso ejecutivo de alquileres | [VERIFICAR VIGENCIA: post-Ley 10906/2023] |
+| Ley 8465 CPCC Cordoba | 750 | Intimacion previa obligatoria al desalojo por falta de pago - 10 dias corridos, deuda de 2 meses | [VERIFICAR VIGENCIA] |
+| Ley 8465 CPCC Cordoba | 765 | Separacion desalojo / cobro de alquileres | [VERIFICAR VIGENCIA] |
+| Ley 8465 CPCC Cordoba | 414 y ss. | Proceso ejecutivo de alquileres | [VERIFICAR VIGENCIA] |
 
 ________________________________________
 
@@ -63,7 +63,7 @@ NOTAS AL PIE - EFECTOS, PLAZOS Y SIGUIENTES PASOS:
 
 4. SEPARACION DE PROCESOS: la carta documento puede hacer referencia al inicio de ambos procesos (desalojo y ejecucion), pero son dos acciones judiciales distintas que tramitan por separado. El abogado debe decidir si inicia uno, el otro o ambos.
 
-5. SI EL LOCATARIO NO CUMPLE EN EL PLAZO: el propietario puede interponer la demanda de desalojo por falta de pago ante el Juzgado de Primera Instancia en lo Civil y Comercial de la Primera Circunscripcion (Cordoba capital) o ante el juzgado competente segun el domicilio del inmueble. Verificar competencia por cuantia (juez de paz vs. juzgado civil) conforme acordada vigente del TSJ Cordoba `[VERIFICAR MONTO ACTUALIZADO: monto de competencia por cuantia - acordada TSJ Cordoba]`.
+5. SI EL LOCATARIO NO CUMPLE EN EL PLAZO: el propietario puede interponer la demanda de desalojo por falta de pago ante el Juzgado de Primera Instancia en lo Civil y Comercial competente segun el domicilio del inmueble. En Cordoba capital (Primera Circunscripcion) no hay jueces de paz: la causa va siempre a un juzgado civil y comercial. Si el inmueble esta en el interior de la provincia, verificar la competencia por cuantia del juez de paz de campania (Ley 8435, arts. 45-51) `[VERIFICAR MONTO ACTUALIZADO: topes de competencia por cuantia - acordada TSJ Cordoba]`.
 
 6. TITULO EJECUTIVO: para ejecutar los alquileres, el contrato de locacion debe tener firma reconocida judicialmente o certificada notarialmente. Si no la tiene, el proceso ejecutivo no es viable sin ese paso previo.
 
@@ -76,7 +76,7 @@ Marcadores pendientes:
 
 Normas con [VERIFICAR VIGENCIA]:
 - CCCN arts. 1208, 1219 (texto post-DNU 70/2023)
-- Ley 8465 CPCC Cordoba arts. 751 y ss., 765, 414 y ss. (post-Ley 10906/2023)
+- Ley 8465 CPCC Cordoba arts. 750 (intimacion previa), 765 (separacion cobro/desalojo), 414 y ss. (ejecutivo)
 
 Decisiones estructurales por defecto:
 - El modelo menciona ambas acciones (desalojo + ejecutivo) como apercibimiento; el abogado decide cuales iniciar efectivamente.

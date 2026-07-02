@@ -49,7 +49,7 @@ NORMAS APLICABLES:
 | CCCN | 2048 | Obligacion del propietario de pagar expensas - obligacion propter rem | [VERIFICAR VIGENCIA] |
 | CCCN | 2056 | Reglamento de copropiedad - contenido - puede prever certificado de expensas como titulo ejecutivo | [VERIFICAR VIGENCIA] |
 | CCCN | 2044 | Consorcio de propietarios - personalidad y legitimacion para accionar | [VERIFICAR VIGENCIA] |
-| Ley 8465 CPCC Cordoba | 414 y ss. | Proceso ejecutivo - titulo ejecutivo habil | [VERIFICAR VIGENCIA: post-Ley 10906/2023] |
+| Ley 8465 CPCC Cordoba | 414 y ss. | Proceso ejecutivo - titulo ejecutivo habil | [VERIFICAR VIGENCIA] |
 
 ________________________________________
 
@@ -61,7 +61,7 @@ NOTAS AL PIE - EFECTOS, PLAZOS Y SIGUIENTES PASOS:
 
 3. INTERES POR MORA: si el reglamento de copropiedad prevee tasa de interes por mora en el pago de expensas, mencionar en la carta documento la tasa aplicable (o usar `[VERIFICAR MONTO ACTUALIZADO: tasa de interes por mora - reglamento de copropiedad del consorcio]` si no se la tiene a mano).
 
-4. SI EL COPROPIETARIO NO PAGA EN EL PLAZO: el consorcio, a traves de su abogado, puede interponer demanda ejecutiva de expensas ante el Juzgado de Primera Instancia en lo Civil y Comercial competente. El certificado de expensas debidamente confeccionado es el titulo. Verificar competencia por cuantia (juez de paz vs. juzgado civil) conforme acordada vigente del TSJ Cordoba `[VERIFICAR MONTO ACTUALIZADO: monto de competencia por cuantia - acordada TSJ Cordoba]`.
+4. SI EL COPROPIETARIO NO PAGA EN EL PLAZO: el consorcio, a traves de su abogado, puede interponer demanda ejecutiva de expensas ante el Juzgado de Primera Instancia en lo Civil y Comercial competente. El certificado de expensas debidamente confeccionado es el titulo. En Cordoba capital no hay jueces de paz: la causa va siempre a un juzgado civil y comercial. Si el inmueble esta en el interior, verificar la competencia por cuantia del juez de paz de campania (Ley 8435, arts. 45-51) `[VERIFICAR MONTO ACTUALIZADO: topes de competencia por cuantia - acordada TSJ Cordoba]`.
 
 5. PROPIETARIO REGISTRAL: la obligacion de pagar expensas recae sobre el titular dominial registrado. Si la unidad fue vendida y el nuevo propietario no inscribio su dominio, la accion va contra el registrado. Si hay transferencia reciente, verificar el titular actual en el Registro General de la Provincia de Cordoba.
 
@@ -76,7 +76,7 @@ Marcadores pendientes:
 
 Normas con [VERIFICAR VIGENCIA]:
 - CCCN arts. 2044, 2048, 2056, 2065
-- Ley 8465 CPCC Cordoba arts. 414 y ss. (post-Ley 10906/2023)
+- Ley 8465 CPCC Cordoba arts. 414 y ss. (proceso ejecutivo)
 
 Decisiones estructurales por defecto:
 - Plazo de intimacion fijado en 15 dias habiles; el abogado puede ajustarlo.
