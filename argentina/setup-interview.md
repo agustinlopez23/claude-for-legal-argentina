@@ -211,6 +211,42 @@ Impacto: el sistema aplica el baremo y los criterios de ese fuero por defecto y 
 
 ---
 
+### Bloque 2-quater - Configuración inmobiliaria
+
+Responder solo si derecho inmobiliario (locación, compraventa, propiedad horizontal o corretaje) figura entre las áreas de práctica.
+
+---
+
+**P5-quater. Rol predominante del cliente**
+
+Opciones: propietario (locador o vendedor) / locatario o comprador / corredor / consorcio o administrador / mixto (indicar proporción aproximada si la sabés).
+
+Ejemplo: `Propietario, con algún caso de corretaje`
+
+Impacto: completa la variable `ROL_PREDOMINANTE` del perfil. El sistema activa por defecto el módulo de análisis correspondiente (resguardo del locador, defensas del locatario, comisión del corredor, ejecución de expensas del consorcio). Si hay conflicto de intereses en una misma sesión, el sistema alerta antes de continuar.
+
+---
+
+**P6-quater. Tipo de operación de mayor volumen**
+
+Opciones: locación urbana / compraventa y boleto / propiedad horizontal / corretaje / mixto.
+
+Ejemplo: `TIPO_OPERACION_HABITUAL: locación urbana`
+
+Impacto: completa la variable `TIPO_OPERACION_HABITUAL`. El sistema prioriza la lógica correspondiente (identificación de régimen de locación A/B/C, oponibilidad del boleto, certificado de expensas como título ejecutivo, procedencia de comisión).
+
+---
+
+**P7-quater. Jurisdicción inmobiliaria habitual**
+
+Indicar la provincia o ciudad donde se ubican la mayor parte de los inmuebles y donde tramitan los procesos.
+
+Ejemplo: `Córdoba capital` / `CABA` / `PBA - departamento judicial de La Plata`
+
+Impacto: completa la variable `JURISDICCION_HABITUAL`. Si es Córdoba, el sistema carga la capa jurisdiccional `inmobiliario/inmobiliario-CORDOBA-CLAUDE.md` (CPCC Ley 8465 para desalojo, Ley 9445 de corretaje, sellos provinciales, Registro General) sin preguntar en cada sesión. Para otras provincias, indica qué capa jurisdiccional falta cargar.
+
+---
+
 ### Bloque 3 - Configuración societaria
 
 Opciones: IGJ (CABA) / DPPJ (PBA) / ambas / otra provincia.
@@ -334,9 +370,10 @@ Al terminar de responder, el sistema genera un CLAUDE.md personalizado con:
 5. Configuración medicina legal (si aplica): organismo/rol pericial, fueros, especialidad y organismo requirente cargados.
 6. Configuración societaria (si aplica): jurisdicción de inscripción y módulos activados.
 7. Configuración tributaria (si aplica): tributos y fuero de litigio.
-8. Documentos semilla referenciados (si los cargaste).
-9. Preferencias de formato registradas.
-10. Regla de diagnóstico previo configurada según tu respuesta.
+8. Configuración inmobiliaria (si aplica): rol predominante, tipo de operación y jurisdicción (con capa Córdoba cargada si corresponde).
+9. Documentos semilla referenciados (si los cargaste).
+10. Preferencias de formato registradas.
+11. Regla de diagnóstico previo configurada según tu respuesta.
 
 El archivo generado reemplaza el CLAUDE.md genérico del repo. Podés editarlo
 directamente o volver a correr la entrevista para regenerarlo.

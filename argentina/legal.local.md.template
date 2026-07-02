@@ -142,6 +142,18 @@ REGIMEN_CAMBIARIO_NOTA:   # actualizar con restricciones BCRA vigentes al moment
 
 ---
 
+## Inmobiliario
+
+```
+ROL_PREDOMINANTE:         # propietario/locador | locatario/comprador | corredor | consorcio/administrador | mixto
+TIPO_OPERACION_HABITUAL:  # locación urbana | compraventa/boleto | propiedad horizontal | corretaje | mixto
+JURISDICCION_HABITUAL:    # Córdoba capital | CABA | PBA (departamento) | otra provincia | mixta
+MATRICULA_CORREDOR:       # (si corretaje) colegio provincial y número - ej. CPCPI Córdoba N°
+REGISTRO_INMOBILIARIO:    # Registro General de la Provincia (Córdoba) | Registro de la Propiedad Inmueble CABA | otro
+```
+
+---
+
 ## Privacidad y datos personales
 
 ```

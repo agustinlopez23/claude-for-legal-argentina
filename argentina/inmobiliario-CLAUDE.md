@@ -10,18 +10,25 @@
 
 ## Configuración inicial - completar antes de usar
 
+Estas tres variables se completan de una de dos formas, una sola vez:
+
+1. **Entrevista de configuración:** correr "Corré la entrevista de configuración" y responder el Bloque 2-quater de `argentina/setup-interview.md`. El sistema integra las respuestas al generar el CLAUDE.md personalizado.
+2. **Archivo local:** cargar la sección "Inmobiliario" de `legal.local.md` (copiar `legal.local.md.template`). El sistema lee ese archivo cuando está disponible y no lo sube al repositorio.
+
+Mientras estas variables estén vacías, el sistema opera con supuestos genéricos y emite `[CONFIGURACIÓN INCOMPLETA]` al inicio del análisis en lugar de asumir el rol o la jurisdicción del cliente.
+
 **ROL_PREDOMINANTE:**
-Indicar el rol habitual de tu cliente. Opciones: "propietario", "locatario", "corredor", "ambos", "consorcio".
+Rol habitual del cliente. Opciones: "propietario/locador", "locatario/comprador", "corredor", "consorcio/administrador", "mixto".
 
 Ejemplo: `ROL_PREDOMINANTE: propietario`
 
 **TIPO_OPERACION_HABITUAL:**
-Indicar el tipo de operación de mayor volumen. Opciones: "locación urbana", "compraventa", "propiedad horizontal", "mixto".
+Tipo de operación de mayor volumen. Opciones: "locación urbana", "compraventa/boleto", "propiedad horizontal", "corretaje", "mixto".
 
 Ejemplo: `TIPO_OPERACION_HABITUAL: locación urbana`
 
 **JURISDICCION_HABITUAL:**
-Indicar la jurisdicción donde operan la mayor parte de los inmuebles y procesos.
+Jurisdicción donde se ubican la mayor parte de los inmuebles y tramitan los procesos. Si es Córdoba, el sistema carga automáticamente la capa `inmobiliario/inmobiliario-CORDOBA-CLAUDE.md`.
 
 Ejemplo: `JURISDICCION_HABITUAL: Córdoba capital (cargar inmobiliario-CORDOBA-CLAUDE.md)`
 
