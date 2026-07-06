@@ -28,7 +28,7 @@ Activar cuando el usuario pida redactar o preparar:
 
 **NO activar para:**
 - Telegramas laborales (usar `telegramas-SKILL.md`)
-- Escritos judiciales de desalojo o ejecucion (tirada 2 - pendiente)
+- Escritos judiciales de desalojo o ejecucion (usar `escritos/escritos-inmobiliario-SKILL.md`)
 - Analisis de contratos sin pedido de redaccion de comunicacion fehaciente
 - Respuestas a intimaciones recibidas que requieran estrategia procesal antes de redactar
 

@@ -43,7 +43,7 @@ Este perfil cubre práctica inmobiliaria argentina: locación urbana bajo CCCN y
 **Articulación con otros perfiles:**
 - Complementa `contratos/CLAUDE.md` para análisis y revisión de contratos de locación aportados.
 - Ante relación de consumo (locador proveedor profesional): activar criterio de `argentina/CLAUDE.md` sección consumidor.
-- Ante escritos de desalojo o ejecución: el skill de escritos judiciales es tirada 2 (pendiente).
+- Ante escritos de desalojo o ejecución: cargar `inmobiliario/escritos/escritos-inmobiliario-SKILL.md` (demanda de desalojo por falta de pago o vencimiento, ejecución de alquileres, ejecución de expensas).
 
 ---
 
@@ -119,7 +119,7 @@ RG ARCA vigente - los valores se actualizan con frecuencia]
 ### Análisis de contrato de locación aportado
 
 1. Verificar fecha de celebración e identificar el régimen (A, B o C).
-2. Aplicar red-flags específicas de locación (archivo `red-flags-locación.md` - pendiente de escritura en tirada 2). Complementa el flujo de `contratos/CLAUDE.md`.
+2. Aplicar red-flags específicas de locación (archivo `inmobiliario/red-flags-locacion.md`). Complementa el flujo de `contratos/CLAUDE.md`.
 3. Régimen B: verificar ajuste por ICL BCRA, plazo mínimo de 3 años, garantías dentro de la lista taxativa de la Ley 27.551 y registro ante ARCA. Cláusulas que se aparten de esos requisitos son potencialmente nulas.
 4. Régimen C: verificar si hay cláusula de ajuste (ausencia es red-flag de riesgo alto en contratos de largo plazo), mecanismo de rescisión anticipada (debe cuantificar el 10% o pactar expresamente otro criterio), garantías atípicas (analizar si requieren inscripción registral para ser oponibles).
 
@@ -193,8 +193,10 @@ El sistema identifica el rol al inicio de la consulta. Si hay conflicto de inter
 
 - `argentina/inmobiliario/inmobiliario-CORDOBA-CLAUDE.md` - capa jurisdiccional Córdoba: CPCC Ley 8465 (desalojo), Ley 9445 (corretaje), sellos provinciales, fueros. Cargar cuando la operación es en Córdoba.
 - `argentina/inmobiliario/intimaciones/intimaciones-inmobiliario-SKILL.md` - skill de comunicaciones fehacientemente fundadas en materia inmobiliaria (intimaciones de pago, de desalojo extrajudicial, de expensas, rescisión anticipada, vicios). Cargar cuando se pida una carta documento o intimación inmobiliaria.
+- `argentina/inmobiliario/escritos/escritos-inmobiliario-SKILL.md` - skill de escritos judiciales de desalojo y ejecución (demanda de desalojo por falta de pago o vencimiento, ejecución de alquileres art. 414 y ss., ejecución de expensas). Cargar cuando se pida redactar una demanda de desalojo o una ejecución en materia inmobiliaria.
 - `argentina/contratos/CLAUDE.md` + `argentina/contratos/red-flags.md` - cargar para revisión detallada de contrato de locación o compraventa aportado.
-- `argentina/inmobiliario/red-flags-locación.md` - alertas específicas de contratos de locación (pendiente - tirada 2).
+- `argentina/inmobiliario/red-flags-locacion.md` - alertas específicas de contratos de locación urbana (nulidad absoluta / riesgo alto / riesgo medio). Se aplica sobre cualquier contrato de locación aportado.
+- `argentina/ejemplos-inmobiliario.md` - casos modelo de desalojo y ejecución con quantum, plazos y checklists (marco Córdoba Ley 8465). Ejemplos concretos pendientes de documentos semilla; checklists ya operativos.
 
 ---
 
