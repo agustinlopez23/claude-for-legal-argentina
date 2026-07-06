@@ -483,6 +483,7 @@ argentina/
   inmobiliario-CLAUDE.md            # Perfil derecho inmobiliario (locación, compraventa, PH, corretaje - federal)
   inmobiliario/
     MANUAL-COWORK.md                # Manual de uso del perfil en Claude Desktop + Cowork (entrada para el equipo)
+    COMO-FUNCIONA.md                # Referencia técnica: arquitectura, qué configurar y dónde, mantenimiento
     inmobiliario-CORDOBA-CLAUDE.md  # Capa jurisdiccional Córdoba: CPCC Ley 8465, Ley 9445 corretaje, sellos, Registro General
     intimaciones/
       intimaciones-inmobiliario-SKILL.md  # Skill de comunicaciones fehacientes extrajudiciales inmobiliarias

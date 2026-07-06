@@ -192,6 +192,7 @@ El sistema identifica el rol al inicio de la consulta. Si hay conflicto de inter
 ## Archivos complementarios de este perfil
 
 - `argentina/inmobiliario/MANUAL-COWORK.md` - manual de uso del perfil en Claude Desktop + Cowork (setup, qué pedir, cómo leer el output, verificación). Punto de entrada para el usuario y el equipo de la inmobiliaria.
+- `argentina/inmobiliario/COMO-FUNCIONA.md` - referencia técnica: arquitectura en capas, qué valores modificar y en qué archivo (locales gitignoreados), dónde van los documentos semilla, qué no tocar. Para quien mantiene el sistema.
 
 - `argentina/inmobiliario/inmobiliario-CORDOBA-CLAUDE.md` - capa jurisdiccional Córdoba: CPCC Ley 8465 (desalojo), Ley 9445 (corretaje), sellos provinciales, fueros. Cargar cuando la operación es en Córdoba.
 - `argentina/inmobiliario/intimaciones/intimaciones-inmobiliario-SKILL.md` - skill de comunicaciones fehacientemente fundadas en materia inmobiliaria (intimaciones de pago, de desalojo extrajudicial, de expensas, rescisión anticipada, vicios). Cargar cuando se pida una carta documento o intimación inmobiliaria.
