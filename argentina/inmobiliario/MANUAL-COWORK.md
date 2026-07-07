@@ -4,9 +4,11 @@ Este manual explica cómo usar el perfil inmobiliario (locación, desalojo, ejec
 de alquileres y expensas, marco Córdoba Ley 8465) desde **Claude Desktop + Cowork**.
 Es para vos y el equipo de la inmobiliaria. No hace falta saber de programación.
 
-**Qué hace el sistema:** redacta intimaciones, demandas de desalojo, ejecuciones,
-y revisa contratos de locación, con el criterio de tu estudio y marcando lo que hay
-que verificar. **Qué NO hace:** no reemplaza al abogado. Todo lo que genera es un
+**Qué hace el sistema:** responde consultas legales y escenarios ("qué pasa si el
+inquilino no paga", "puedo rescindir antes"), revisa contratos de locación ya firmados,
+y -cuando lo pedís- redacta intimaciones, demandas de desalojo y ejecuciones. Todo con
+el criterio de tu estudio y marcando lo que hay que verificar. **Qué NO hace:** no
+reemplaza al abogado. Las consultas son **orientativas** y lo que redacta es un
 **borrador para revisión**: vos verificás, completás y firmás.
 
 ---
@@ -35,7 +37,37 @@ Hacés esto una sola vez. Después es abrir y pedir.
 
 ## Uso diario — qué pedir
 
-Escribís en lenguaje natural lo que necesitás. El sistema elige la herramienta solo.
+Escribís en lenguaje natural lo que necesitás. No hace falta saber de leyes ni nombrar
+normas: preguntás como le preguntarías a un abogado. El sistema elige la herramienta solo.
+
+### 1. Consultas y escenarios (lo que más vas a usar)
+
+Preguntá tu situación o tu duda en tus palabras. El sistema primero identifica **a quién
+estás asesorando** (al dueño, al inquilino, como corredor o al consorcio) —lo infiere de
+tu pregunta o te lo pregunta en una línea— y después te responde.
+
+| Necesitás… | Escribí algo como… |
+|---|---|
+| Saber qué podés hacer ante una mora | "El inquilino debe 2 meses, ¿qué puedo hacer?" |
+| Evaluar un escenario | "¿Qué pasa si el inquilino se quiere ir antes de tiempo?" |
+| Entender un recaudo | "¿Tengo que intimar antes de demandar el desalojo?" |
+| Orientarte sobre expensas | "¿Cómo cobro las expensas que debe un propietario?" |
+| Chequear tu comisión como corredor | "¿Cuándo tengo derecho a cobrar la comisión?" |
+
+**Cómo viene la respuesta:** en castellano llano, con este orden — la **respuesta**, **en
+qué se basa** (las normas), **ojo con esto** (lo que podrías pasar por alto), y **cuándo
+llamar al abogado** (el límite de la orientación). Cierra recordándote que es orientativa.
+
+### 2. Revisar un contrato ya firmado
+
+Pegá el contrato o adjuntalo y preguntá lo que quieras ("¿está bien esto?", "¿qué riesgos
+tiene?"). El sistema corre solo el análisis de **red-flags de locación** y te marca las
+cláusulas problemáticas.
+
+### 3. Pedir que redacte (cuando la consulta termina en un documento)
+
+Si la orientación desemboca en una carta o un escrito, pedilo y lo redacta. También podés
+pedirlo directo.
 
 | Necesitás… | Escribí algo como… | Qué usa el sistema |
 |---|---|---|
@@ -45,7 +77,6 @@ Escribís en lenguaje natural lo que necesitás. El sistema elige la herramienta
 | Demandar el desalojo por vencimiento | "Demanda de desalojo por vencimiento del contrato" | Skill de escritos + modelo 02 |
 | Ejecutar alquileres adeudados | "Iniciá la ejecución de los alquileres" | Skill de escritos + modelo 03 |
 | Ejecutar expensas | "Ejecución de expensas del consorcio…" | Skill de escritos + modelo 04 |
-| Revisar un contrato de locación | Pegá el contrato o adjuntalo | Red-flags de locación (automático) |
 
 **Antes de redactar, el sistema te pide los datos que faltan** (partes, fechas,
 montos, si ya cursaste la intimación previa, etc.). Contestá con lo que tengas; lo

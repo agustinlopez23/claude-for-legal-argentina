@@ -19,7 +19,7 @@ la general cuando hay conflicto.
 | 1. Perfil raíz | `argentina/CLAUDE.md` | Reglas generales, routing, reglas de citación inmodificables |
 | 2. Perfil de área | `argentina/inmobiliario-CLAUDE.md` | Lógica inmobiliaria: 3 regímenes de locación, compraventa, PH, corretaje |
 | 3. Capa jurisdiccional | `inmobiliario/inmobiliario-CORDOBA-CLAUDE.md` | Córdoba: CPCC Ley 8465 (desalojo arts. 750-765), sellos, Registro General |
-| 4. Skills | `inmobiliario/intimaciones/` y `inmobiliario/escritos/` | Cómo redactar cada pieza (intimaciones, demandas, ejecuciones) |
+| 4. Skills | `inmobiliario/consulta/`, `inmobiliario/intimaciones/` y `inmobiliario/escritos/` | Cómo responder una consulta (formato consultivo) y cómo redactar cada pieza (intimaciones, demandas, ejecuciones) |
 | 5. Semilla | Google Drive (fuera del repo) | Estilo y criterio reales del estudio |
 
 **Routing automático:** cuando tu consulta es de locación / desalojo / ejecución, el
@@ -106,6 +106,7 @@ inmobiliario/
   inmobiliario-CORDOBA-CLAUDE.md   # Capa Córdoba: arts. verificados 750-765, 414 y ss.
   red-flags-locacion.md            # Alertas al revisar un contrato de locación
   protocolo-testing.md             # Casos de control manuales (calidad)
+  consulta/                        # Skill de consulta y escenarios (formato consultivo) - puerta de entrada
   intimaciones/                    # Skill de cartas documento / intimaciones + 5 modelos
   escritos/                        # Skill de demandas y ejecuciones + 4 modelos
 ```
