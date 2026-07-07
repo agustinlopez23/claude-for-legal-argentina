@@ -12,9 +12,9 @@
 #  que ya vienen en macOS y en la mayoria de los Linux.
 # ============================================================
 set -euo pipefail
-OWNER="Probanza-ar"
+OWNER="agustinlopez23"
 REPO="claude-for-legal-argentina"
-BRANCH="main"
+BRANCH="inmobiliario-cba"
 DEST="$HOME/claude-for-legal-argentina"
 
 echo "Descargando e instalando en $DEST ..."

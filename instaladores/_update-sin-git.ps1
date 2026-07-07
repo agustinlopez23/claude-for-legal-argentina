@@ -9,9 +9,9 @@
 #  Se autolocaliza: el repo es la carpeta padre de \instaladores.
 # ============================================================
 $ErrorActionPreference = 'Stop'
-$owner  = 'Probanza-ar'
+$owner  = 'agustinlopez23'
 $repo   = 'claude-for-legal-argentina'
-$branch = 'main'
+$branch = 'inmobiliario-cba'
 
 $dest = Split-Path -Parent $PSScriptRoot   # carpeta padre de \instaladores
 $url  = "https://codeload.github.com/$owner/$repo/zip/refs/heads/$branch"

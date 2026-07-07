@@ -8,13 +8,13 @@ REM  en tu carpeta de usuario y programa la actualizacion
 REM  automatica al iniciar sesion.
 REM
 REM  Este archivo se baja SUELTO desde:
-REM  https://raw.githubusercontent.com/Probanza-ar/claude-for-legal-argentina/main/instaladores/instalar-sin-git.bat
+REM  https://raw.githubusercontent.com/agustinlopez23/claude-for-legal-argentina/inmobiliario-cba/instaladores/instalar-sin-git.bat
 REM  Doble clic y listo. Requiere repo publico (no pide credenciales).
 REM ============================================================
 setlocal
-set "OWNER=Probanza-ar"
+set "OWNER=agustinlopez23"
 set "REPONAME=claude-for-legal-argentina"
-set "BRANCH=main"
+set "BRANCH=inmobiliario-cba"
 set "INSTALL_DIR=%USERPROFILE%\claude-for-legal-argentina"
 
 echo Descargando e instalando en %INSTALL_DIR% ...

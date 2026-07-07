@@ -10,9 +10,9 @@
 #  Se autolocaliza: el repo es la carpeta padre de /instaladores.
 # ============================================================
 set -euo pipefail
-OWNER="Probanza-ar"
+OWNER="agustinlopez23"
 REPO="claude-for-legal-argentina"
-BRANCH="main"
+BRANCH="inmobiliario-cba"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DEST="$(cd "$SCRIPT_DIR/.." && pwd)"
